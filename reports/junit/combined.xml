@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites><testsuite name="google_search.Browser Test Functionality" tests="1" errors="0" failures="0" skipped="0" time="11.553163" timestamp="2025-11-07T14:28:56.470264" hostname="bdc11-l-42862z1"><testcase classname="google_search.Browser Test Functionality" name="Basic Browser Test" status="passed" time="11.553163"><system-out>
+
+@scenario.begin
+  Scenario: Basic Browser Test
+    Given I am on the Python website ... passed in 8.875s
+    When I look at the page title ... passed in 0.024s
+    Then I should see Python in the title ... passed in 2.653s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+</system-out></testcase></testsuite><testsuite name="google_search.Browser Test Functionality" tests="1" errors="0" failures="0" skipped="0" time="8.817558" timestamp="2025-11-07T14:36:43.601243" hostname="bdc11-l-42862z1"><testcase classname="google_search.Browser Test Functionality" name="Basic Browser Test" status="passed" time="8.817558"><system-out>
+
+@scenario.begin
+  Scenario: Basic Browser Test
+    Given I am on the Python website ... passed in 8.792s
+    When I look at the page title ... passed in 0.023s
+    Then I should see Python in the title ... passed in 0.002s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+</system-out></testcase></testsuite><testsuite name="google_search.Browser Test Functionality" tests="1" errors="0" failures="0" skipped="0" time="9.033124" timestamp="2025-11-07T14:42:38.587112" hostname="bdc11-l-42862z1"><testcase classname="google_search.Browser Test Functionality" name="Basic Browser Test" status="passed" time="9.033124"><system-out>
+
+@scenario.begin
+  Scenario: Basic Browser Test
+    Given I am on the Python website ... passed in 9.002s
+    When I look at the page title ... passed in 0.029s
+    Then I should see Python in the title ... passed in 0.003s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+</system-out></testcase></testsuite></testsuites>

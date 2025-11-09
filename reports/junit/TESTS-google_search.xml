@@ -1,0 +1,23 @@
+<testsuite name="google_search.Browser Test Functionality" tests="2" errors="0" failures="0" skipped="0" time="14.841837" timestamp="2025-11-08T00:07:58.682573" hostname="bdc11-l-42862z1"><testcase classname="google_search.Browser Test Functionality" name="Basic Browser Test" status="passed" time="5.879211"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Basic Browser Test
+    Given I am on the Python website ... passed in 5.863s
+    When I look at the page title ... passed in 0.014s
+    Then I should see Python in the title ... passed in 0.002s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="google_search.Browser Test Functionality" name="Search Results Stats" status="passed" time="8.962625"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Search Results Stats
+    Given I am on Google's homepage ... passed in 8.765s
+    When I search for JCI ... passed in 0.196s
+    Then I should see search results count ... passed in 0.001s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase></testsuite>
